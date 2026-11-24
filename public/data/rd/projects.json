@@ -1,18 +1,48 @@
 {
-  "generated": "2026-11-18T00:20:57.913Z",
+  "generated": "2026-11-24T22:49:57.013Z",
   "tier1": [
+    {
+      "id": "ab",
+      "companyName": "AB",
+      "application": "Cochlear Implant",
+      "projectStatus": "Explore simulated fouling & roughened platinum.",
+      "tier": 1,
+      "lastUpdated": "2026-11-24",
+      "nreStatus": "Paid",
+      "isInternal": false,
+      "owners": [
+        "Min"
+      ],
+      "notes": [],
+      "logoPath": "/images/rd-logos/ab.svg"
+    },
+    {
+      "id": "mayo-clinic",
+      "companyName": "Mayo Clinic",
+      "application": "Biliary Shunt",
+      "projectStatus": "Evaluate side emitting fiberoptic. Consult with Chris on power supply",
+      "tier": 1,
+      "lastUpdated": "2026-11-24",
+      "nreStatus": "Paid",
+      "isInternal": false,
+      "owners": [
+        "Ethan"
+      ],
+      "notes": [],
+      "logoPath": "/images/rd-logos/mayo-clinic.svg"
+    },
     {
       "id": "fearsome",
       "companyName": "Fearsome",
       "application": "PEEK Neuroimplant",
-      "projectStatus": "Assembling components to power setup",
+      "projectStatus": "Awaiting IDEX connector. Silq to begin feasibility",
       "tier": 1,
-      "lastUpdated": "2026-10-19",
+      "lastUpdated": "2026-11-22",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [
         "Ethan",
-        "Min"
+        "Brian"
       ],
       "notes": []
     },
@@ -20,42 +50,30 @@
       "id": "alcon",
       "companyName": "Alcon",
       "application": "Contact/IoL",
-      "projectStatus": "Awaiting cell adhesion procedure. Audrey working on lense CA",
+      "projectStatus": "Awaiting cell adhesion procedure. Audrey to try 10 min CA. New samples requested",
       "tier": 1,
-      "lastUpdated": "2026-11-17",
+      "lastUpdated": "2026-11-22",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
-        "Audrey"
+        "Audrey",
+        "Brian"
       ],
       "notes": [],
       "logoPath": "/images/rd-logos/alcon.svg"
     },
     {
-      "id": "abyrx",
-      "companyName": "Abyrx",
-      "application": "Bone Void Filler Syringe",
-      "projectStatus": "treat 10 syringe samples with 2X Silq formulation",
-      "tier": 1,
-      "lastUpdated": "2026-11-16",
-      "nreStatus": "Paid",
-      "isInternal": false,
-      "owners": [
-        "Na"
-      ],
-      "notes": []
-    },
-    {
       "id": "medicone",
       "companyName": "Medicone",
       "application": "Gastric Balloon",
-      "projectStatus": "Inflation Parts received 11/12. Na to perform feasibility",
+      "projectStatus": "Brian to request meeting. Na to find quartz vessel",
       "tier": 1,
       "lastUpdated": "2026-11-15",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
-        "Na"
+        "Na",
+        "Brian"
       ],
       "notes": []
     },
@@ -68,7 +86,9 @@
       "lastUpdated": "2026-11-16",
       "nreStatus": "Internal",
       "isInternal": true,
-      "owners": [],
+      "owners": [
+        "Na"
+      ],
       "notes": []
     },
     {
@@ -76,20 +96,6 @@
       "companyName": "Ureteral Stent Tensile",
       "application": "Ureteral Stent",
       "projectStatus": "Min to test on Instron",
-      "tier": 1,
-      "lastUpdated": "2026-11-16",
-      "nreStatus": "Internal",
-      "isInternal": true,
-      "owners": [
-        "Min"
-      ],
-      "notes": []
-    },
-    {
-      "id": "ureteral-stent-retention",
-      "companyName": "Ureteral Stent Retention",
-      "application": "Ureteral Stent",
-      "projectStatus": "Min to evaluate (likely will need to repeat on 2nd iteration)",
       "tier": 1,
       "lastUpdated": "2026-11-16",
       "nreStatus": "Internal",
@@ -156,22 +162,38 @@
       "isInternal": true,
       "owners": [],
       "notes": []
+    },
+    {
+      "id": "skydance-vascular",
+      "companyName": "SkyDance Vascular",
+      "application": "Insertion Needles",
+      "projectStatus": "Audrey to evaluate needle coating & potential test methods",
+      "tier": 1,
+      "lastUpdated": "2026-11-24",
+      "nreStatus": "Feasibility Initiated",
+      "isInternal": false,
+      "owners": [
+        "Audrey"
+      ],
+      "notes": []
+    },
+    {
+      "id": "glovebox",
+      "companyName": "Glovebox",
+      "application": "New Lab",
+      "projectStatus": "Brian to contact Brad about transporting, Min to check on renovation process/timeline",
+      "tier": 1,
+      "lastUpdated": "2026-11-24",
+      "nreStatus": "Internal",
+      "isInternal": true,
+      "owners": [
+        "Brian",
+        "Min"
+      ],
+      "notes": []
     }
   ],
   "tier2": [
-    {
-      "id": "ab",
-      "companyName": "AB",
-      "application": "Cochlear Implant",
-      "projectStatus": "Explore simulated fouling & roughened platinum. Receiving roughening recipe 11/18",
-      "tier": 2,
-      "lastUpdated": "2026-11-14",
-      "nreStatus": "Paid",
-      "isInternal": false,
-      "owners": [],
-      "notes": [],
-      "logoPath": "/images/rd-logos/ab.svg"
-    },
     {
       "id": "neptune",
       "companyName": "Neptune",
@@ -201,6 +223,18 @@
       "logoPath": "/images/rd-logos/aspero.jpg"
     },
     {
+      "id": "abyrx",
+      "companyName": "Abyrx",
+      "application": "Bone Void Filler Syringe",
+      "projectStatus": "treat 10 syringe samples with 2X Silq formulation",
+      "tier": 2,
+      "lastUpdated": "2026-11-16",
+      "nreStatus": "Paid",
+      "isInternal": false,
+      "owners": [],
+      "notes": []
+    },
+    {
       "id": "p-trap",
       "companyName": "P-Trap",
       "application": "P-Trap Prototype",
@@ -212,6 +246,34 @@
       "owners": [
         "Ethan",
         "Brian"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ureteral-stent-retention",
+      "companyName": "Ureteral Stent Retention",
+      "application": "Ureteral Stent",
+      "projectStatus": "Min to evaluate once 2nd iteration with improved pigtails received",
+      "tier": 2,
+      "lastUpdated": "2026-11-16",
+      "nreStatus": "Internal",
+      "isInternal": true,
+      "owners": [
+        "Min"
+      ],
+      "notes": []
+    },
+    {
+      "id": "design-33",
+      "companyName": "Vacuplug/Design 33",
+      "application": "Vascular Plug",
+      "projectStatus": "Vacuplug to send samples",
+      "tier": 2,
+      "lastUpdated": "2026-11-24",
+      "nreStatus": "Feasibility Initiated",
+      "isInternal": false,
+      "owners": [
+        "Na"
       ],
       "notes": []
     }
@@ -228,19 +290,6 @@
       "isInternal": false,
       "owners": [],
       "notes": []
-    },
-    {
-      "id": "mayo-clinic",
-      "companyName": "Mayo Clinic",
-      "application": "Biliary Shunt",
-      "projectStatus": "Awaiting Response on quote + samples",
-      "tier": 3,
-      "lastUpdated": "2026-09-15",
-      "nreStatus": "Paid",
-      "isInternal": false,
-      "owners": [],
-      "notes": [],
-      "logoPath": "/images/rd-logos/mayo-clinic.svg"
     },
     {
       "id": "boston-scientific",
@@ -299,7 +348,7 @@
       "application": "Hydrocephalus",
       "projectStatus": "Awaiting Abstract publication + CHOC decision on next steps",
       "tier": 3,
-      "lastUpdated": "2026-09-01",
+      "lastUpdated": "2026-11-24",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [],
@@ -307,24 +356,5 @@
       "logoPath": "/images/rd-logos/choc.svg"
     }
   ],
-  "tier4": [
-    {
-      "id": "design-33",
-      "companyName": "Design 33",
-      "application": "PU Device (friction reduction)",
-      "projectStatus": "PU samples sent for evaluation. No further engagement.",
-      "tier": 4,
-      "lastUpdated": null,
-      "nreStatus": "",
-      "isInternal": false,
-      "notes": [
-        {
-          "id": "note-design33-onhold",
-          "timestamp": "2026-10-07T00:00:00.000Z",
-          "author": "Oct 2026 update",
-          "text": "Moved to On Hold. Was removed from active Excel tracker Oct 7, 2026. Project folder is empty — no samples or agreements received."
-        }
-      ]
-    }
-  ]
+  "tier4": []
 }

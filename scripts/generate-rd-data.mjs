@@ -31,6 +31,7 @@ const SLUG_OVERRIDES = {
   'Ernesto Andrade/Momentum': 'momentum',
   'P-Trap': 'p-trap',
   'Design 33': 'design-33',
+  'Vacuplug/Design 33': 'design-33',
   'Liqid Medical': 'liqid-medical',
   'Mayo Clinic': 'mayo-clinic',
   'Boston Scientific': 'boston-scientific',
@@ -73,8 +74,6 @@ try {
   existingTier4 = []
 }
 
-if (existingTier4.length === 0) existingTier4 = [DESIGN_33]
-
 const wb = XLSX.readFile(XLSX_PATH, { cellDates: false })
 const ws = wb.Sheets['Active']
 const rows = XLSX.utils.sheet_to_json(ws, { defval: '' })
@@ -108,6 +107,10 @@ for (const row of rows) {
     if (!existingTier4.some(project => project.id === slug)) existingTier4.push(entry)
   } else tier3.push(entry)
 }
+
+const activeIds = new Set([...tier1, ...tier2, ...tier3].map(project => project.id))
+existingTier4 = existingTier4.filter(project => !activeIds.has(project.id))
+if (existingTier4.length === 0 && !activeIds.has('design-33')) existingTier4 = [DESIGN_33]
 
 mkdirSync(join(ROOT, 'public', 'data', 'rd'), { recursive: true })
 const output = { generated: new Date().toISOString(), tier1, tier2, tier3, tier4: existingTier4 }
