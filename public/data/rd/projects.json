@@ -1,17 +1,18 @@
 {
-  "generated": "2026-11-24T22:49:57.013Z",
+  "generated": "2026-12-01T21:32:46.169Z",
   "tier1": [
     {
       "id": "ab",
       "companyName": "AB",
       "application": "Cochlear Implant",
-      "projectStatus": "Explore simulated fouling & roughened platinum.",
+      "projectStatus": "Explore simulated fouling & roughened platinum. Ethan to request channel pattern",
       "tier": 1,
-      "lastUpdated": "2026-11-24",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [
-        "Min"
+        "Min",
+        "Ethan"
       ],
       "notes": [],
       "logoPath": "/images/rd-logos/ab.svg"
@@ -22,7 +23,7 @@
       "application": "Biliary Shunt",
       "projectStatus": "Evaluate side emitting fiberoptic. Consult with Chris on power supply",
       "tier": 1,
-      "lastUpdated": "2026-11-24",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [
@@ -50,9 +51,9 @@
       "id": "alcon",
       "companyName": "Alcon",
       "application": "Contact/IoL",
-      "projectStatus": "Awaiting cell adhesion procedure. Audrey to try 10 min CA. New samples requested",
+      "projectStatus": "Audrey to continue on CA for lenses, Brian to request more samples & instruct them not to perform optional coomasie stain",
       "tier": 1,
-      "lastUpdated": "2026-11-22",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
@@ -83,7 +84,7 @@
       "application": "Ureteral Stent",
       "projectStatus": "Optimization",
       "tier": 1,
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Internal",
       "isInternal": true,
       "owners": [
@@ -95,9 +96,9 @@
       "id": "ureteral-stent-tensile",
       "companyName": "Ureteral Stent Tensile",
       "application": "Ureteral Stent",
-      "projectStatus": "Min to test on Instron",
+      "projectStatus": "Min to test on Instron Monday 12/7",
       "tier": 1,
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Internal",
       "isInternal": true,
       "owners": [
@@ -169,7 +170,7 @@
       "application": "Insertion Needles",
       "projectStatus": "Audrey to evaluate needle coating & potential test methods",
       "tier": 1,
-      "lastUpdated": "2026-11-24",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
@@ -267,13 +268,14 @@
       "id": "design-33",
       "companyName": "Vacuplug/Design 33",
       "application": "Vascular Plug",
-      "projectStatus": "Vacuplug to send samples",
+      "projectStatus": "Vacuplug to send samples, Brian to follow up on status of samples",
       "tier": 2,
       "lastUpdated": "2026-11-24",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
-        "Na"
+        "Na",
+        "Brian"
       ],
       "notes": []
     }
@@ -295,9 +297,9 @@
       "id": "boston-scientific",
       "companyName": "Boston Scientific",
       "application": "Biliary Shunt",
-      "projectStatus": "Experimental Protocol in process. Follow up early november",
+      "projectStatus": "Experimental Protocol in process. Brian followed up 12/1",
       "tier": 3,
-      "lastUpdated": "2026-10-04",
+      "lastUpdated": "2026-12-01",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [],
