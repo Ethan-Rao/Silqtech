@@ -449,6 +449,7 @@ export default function RepPage({ params }: { params: { slug: string } }) {
                       <a 
                         key={pdf.name}
                         href={pdf.path}
+                        download={`${pdf.name}.pdf`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2 p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors group"
@@ -474,6 +475,7 @@ export default function RepPage({ params }: { params: { slug: string } }) {
                       <a 
                         key={pdf.name}
                         href={pdf.path}
+                        download={`${pdf.name}.pdf`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2 p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors group"
@@ -498,6 +500,7 @@ export default function RepPage({ params }: { params: { slug: string } }) {
                       <a 
                         key={pdf.name}
                         href={pdf.path}
+                        download={`${pdf.name}.pdf`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2 p-2 rounded-lg bg-white/5 hover:bg-white/10 transition-colors group"

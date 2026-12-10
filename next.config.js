@@ -29,6 +29,29 @@ const nextConfig = {
           },
         ],
       },
+      ...[
+        ['/pdfs/pricing/premier-pricing.pdf', 'Premier Facility Pricing Sheet.pdf'],
+        ['/pdfs/pricing/vizient-pricing.pdf', 'Vizient Facility Pricing Sheet.pdf'],
+        ['/pdfs/pricing/va-pricing.pdf', 'VA Facility Pricing Sheet.pdf'],
+        ['/pdfs/comedicalpricing/premier-pricing.pdf', 'Premier Facility Pricing Sheet.pdf'],
+        ['/pdfs/comedicalpricing/vizient-pricing.pdf', 'Vizient Facility Pricing Sheet.pdf'],
+        ['/pdfs/comedicalpricing/va-pricing.pdf', 'VA Facility Pricing Sheet (2026).pdf'],
+        ['/pdfs/cleartract-ifu.pdf', 'ClearTract SPT IFU.pdf'],
+        ['/pdfs/cleartract-bifold.pdf', 'ClearTract SPT Bi-Fold.pdf'],
+        ['/pdfs/cleartract-bifold-comedical.pdf', 'ClearTract SPT Bi-Fold.pdf'],
+        ['/pdfs/sales-marketing-slides.pdf', 'Sales & Marketing Slides.pdf'],
+        ['/pdfs/technology-overview.pdf', 'Technology Overview.pdf'],
+        ['/pdfs/testimonials.pdf', 'Full Physician and Patient Testimonials.pdf'],
+        ['/pdfs/cleartract-testimonial-handout.pdf', 'ClearTract Testimonial Handout.pdf'],
+      ].map(([source, filename]) => ({
+        source,
+        headers: [
+          {
+            key: 'Content-Disposition',
+            value: `inline; filename="${filename}"`,
+          },
+        ],
+      })),
     ]
   },
 
