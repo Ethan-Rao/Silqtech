@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-01T21:32:46.169Z",
+  "generated": "2026-12-10T20:47:04.846Z",
   "tier1": [
     {
       "id": "ab",
       "companyName": "AB",
       "application": "Cochlear Implant",
-      "projectStatus": "Explore simulated fouling & roughened platinum. Ethan to request channel pattern",
+      "projectStatus": "Proceed with protein fouling test",
       "tier": 1,
-      "lastUpdated": "2026-12-01",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [
@@ -21,9 +21,9 @@
       "id": "mayo-clinic",
       "companyName": "Mayo Clinic",
       "application": "Biliary Shunt",
-      "projectStatus": "Evaluate side emitting fiberoptic. Consult with Chris on power supply",
+      "projectStatus": "Awaiting side emitting fibers",
       "tier": 1,
-      "lastUpdated": "2026-12-01",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Paid",
       "isInternal": false,
       "owners": [
@@ -51,9 +51,9 @@
       "id": "alcon",
       "companyName": "Alcon",
       "application": "Contact/IoL",
-      "projectStatus": "Audrey to continue on CA for lenses, Brian to request more samples & instruct them not to perform optional coomasie stain",
+      "projectStatus": "Brian to request more IOL samples & instruct them not to perform optional coomasie stain",
       "tier": 1,
-      "lastUpdated": "2026-12-01",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
@@ -67,9 +67,9 @@
       "id": "medicone",
       "companyName": "Medicone",
       "application": "Gastric Balloon",
-      "projectStatus": "Brian to request meeting. Na to find quartz vessel",
+      "projectStatus": "Brian to send quote. Meeting 12/9.",
       "tier": 1,
-      "lastUpdated": "2026-11-15",
+      "lastUpdated": "2026-12-10",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
@@ -84,7 +84,7 @@
       "application": "Ureteral Stent",
       "projectStatus": "Optimization",
       "tier": 1,
-      "lastUpdated": "2026-12-01",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Internal",
       "isInternal": true,
       "owners": [
@@ -96,9 +96,9 @@
       "id": "ureteral-stent-tensile",
       "companyName": "Ureteral Stent Tensile",
       "application": "Ureteral Stent",
-      "projectStatus": "Min to test on Instron Monday 12/7",
+      "projectStatus": "Min to compile/share initial instron data and repeat with stent samples",
       "tier": 1,
-      "lastUpdated": "2026-12-01",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Internal",
       "isInternal": true,
       "owners": [
@@ -139,9 +139,9 @@
       "id": "ureteral-stent-encrustation",
       "companyName": "Ureteral Stent Encrustation",
       "application": "Ureteral Stent",
-      "projectStatus": "Determine what chemicals required & ordering",
+      "projectStatus": "Perform initial samples with old urease. Ethan to order new urease",
       "tier": 1,
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Internal",
       "isInternal": true,
       "owners": [
@@ -153,28 +153,32 @@
       "notes": []
     },
     {
-      "id": "ureteral-stent-friction-force",
-      "companyName": "Ureteral Stent Friction Force",
-      "application": "Ureteral Stent",
-      "projectStatus": "Evaluate after coating process optimized",
-      "tier": 1,
-      "lastUpdated": "2026-11-16",
-      "nreStatus": "Internal",
-      "isInternal": true,
-      "owners": [],
-      "notes": []
-    },
-    {
       "id": "skydance-vascular",
       "companyName": "SkyDance Vascular",
       "application": "Insertion Needles",
-      "projectStatus": "Audrey to evaluate needle coating & potential test methods",
+      "projectStatus": "Samples should arrive soon. Audrey to evaluate",
       "tier": 1,
-      "lastUpdated": "2026-12-01",
+      "lastUpdated": "2026-12-08",
       "nreStatus": "Feasibility Initiated",
       "isInternal": false,
       "owners": [
         "Audrey"
+      ],
+      "notes": []
+    },
+    {
+      "id": "design-33",
+      "companyName": "Vacuplug/Design 33",
+      "application": "Vascular Plug",
+      "projectStatus": "Brian to send quote and images. Ethan to setup side emitting fiberoptic",
+      "tier": 1,
+      "lastUpdated": "2026-12-08",
+      "nreStatus": "Feasibility Initiated",
+      "isInternal": false,
+      "owners": [
+        "Na",
+        "Brian",
+        "Ethan"
       ],
       "notes": []
     },
@@ -190,6 +194,38 @@
       "owners": [
         "Brian",
         "Min"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ureteral-stent-actinometer",
+      "companyName": "Ureteral Stent Actinometer",
+      "application": "Ureteral Stent",
+      "projectStatus": "Na and Bella to begin creating standard curves",
+      "tier": 1,
+      "lastUpdated": "2026-12-08",
+      "nreStatus": "Internal",
+      "isInternal": true,
+      "owners": [
+        "Na",
+        "Bella",
+        "Ethan"
+      ],
+      "notes": []
+    },
+    {
+      "id": "n-3-aminopropyl-methacrylamide-synthesis",
+      "companyName": "N-3-Aminopropyl methacrylamide synthesis",
+      "application": "Synthesis",
+      "projectStatus": "Brian to order chemicals & separatory funnel",
+      "tier": 1,
+      "lastUpdated": "2026-12-10",
+      "nreStatus": "Internal",
+      "isInternal": true,
+      "owners": [
+        "Brian",
+        "Na",
+        "Audrey"
       ],
       "notes": []
     }
@@ -265,18 +301,15 @@
       "notes": []
     },
     {
-      "id": "design-33",
-      "companyName": "Vacuplug/Design 33",
-      "application": "Vascular Plug",
-      "projectStatus": "Vacuplug to send samples, Brian to follow up on status of samples",
+      "id": "ureteral-stent-friction-force",
+      "companyName": "Ureteral Stent Friction Force",
+      "application": "Ureteral Stent",
+      "projectStatus": "Evaluate after coating process optimized",
       "tier": 2,
-      "lastUpdated": "2026-11-24",
-      "nreStatus": "Feasibility Initiated",
-      "isInternal": false,
-      "owners": [
-        "Na",
-        "Brian"
-      ],
+      "lastUpdated": "2026-11-16",
+      "nreStatus": "Internal",
+      "isInternal": true,
+      "owners": [],
       "notes": []
     }
   ],
